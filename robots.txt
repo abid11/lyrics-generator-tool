@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://lyrics-generator-tool.vercel.app/sitemap.xml
+Sitemap: https://lyrics-generator-tool-three.vercel.app/sitemap.xml
